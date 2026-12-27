@@ -9,10 +9,10 @@
 ## 💼 Competenze tecniche
 
 - 🧠 **Linguaggi**: `Python`, `Java`, `SQL`, `HTML`, `CSS`, `JavaScript`
-- 🔧 **Frameworks**: `Flask`, `Bootstrap`
+- 🔧 **Frameworks**: `Flask`, `Bootstrap`, `Struts2`
 - 🗄️ **Database**: `MySQL`
 - 🐧 **OS**: `Windows`
-- ⚙️ **Tools**: `Git`, `Eclipse`, `VS Code`
+- ⚙️ **Tools**: `Git`, `Eclipse`, `VS Code`, `Android Studio`
 
 ---
 
@@ -23,12 +23,6 @@
 | [Sport Web App](https://github.com/mango0314/Sports_no_Sekai_webapp.git) | Java, JDBC, DAO, MVC | Web app sportiva applicando i pattern DAO e MVC con focus sulla sicurezza SQL injection |
 
 👉 Trovi tutti i miei progetti [qui](https://github.com/andres-dev?tab=repositories)
-
----
-
-## 🎯 Attualmente sto...
-
-- 📚 Lavorando alla mia tesi: sviluppo web sicuro in Python + Flask e difesa da attacchi di tipo XSS
 
 
 ---
