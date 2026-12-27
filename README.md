@@ -16,11 +16,11 @@
 
 ---
 
-## 🛠️ Progetti in evidenza
+## 🛠️ Progetto più recente
 
 | Progetto | Tecnologie | Descrizione |
 |---------|------------|-------------|
-| [Sport Web App](https://github.com/mango0314/Sports_no_Sekai_webapp.git) | Java, JDBC, DAO, MVC | Web app sportiva applicando i pattern DAO e MVC con focus sulla sicurezza SQL injection |
+| [Biblioteca Digitale - Web App](https://github.com/mango0314/Libreria_Digitale) | Java, Struts2, Hibernate, Android | Web app di gestione di una biblioteca sviluppata con le tecnologie indicate e creazione di un client Android che riceve i dati come JSON |
 
 👉 Trovi tutti i miei progetti [qui](https://github.com/andres-dev?tab=repositories)
 
